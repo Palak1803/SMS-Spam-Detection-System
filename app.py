@@ -15,6 +15,28 @@ tfidf = joblib.load("tfidf_vectorizer.pkl")
 # Custom CSS
 st.markdown("""
 <style>
+
+/* Make typed text visible in input fields */
+.stTextArea textarea,
+.stTextInput input {
+    background-color: #ffffff !important;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222 !important;
+}
+
+/* Placeholder text */
+.stTextArea textarea::placeholder,
+.stTextInput input::placeholder {
+    color: #777777 !important;
+    -webkit-text-fill-color: #777777 !important;
+}
+
+/* Input labels */
+.stTextArea label,
+.stTextInput label {
+    color: #ffffff !important;
+}
+
 .stApp {
     background: linear-gradient(135deg, #101329, #20204a);
     color: white;
@@ -38,6 +60,7 @@ st.markdown("""
 }
 </style>
 """, unsafe_allow_html=True)
+
 
 # Header
 st.markdown(
@@ -99,6 +122,7 @@ if check:
             "that the classification is correct."
         )
 
+
 st.divider()
 
 # Project information
@@ -119,3 +143,4 @@ st.markdown(
     "<center>Developed as an AI/ML Mini Project</center>",
     unsafe_allow_html=True
 )
+
